@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "298389319645",
+    "project_id": "fooddonationapp-d8843",
+    "storage_bucket": "fooddonationapp-d8843.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298389319645:android:4df3c7b51fea28c64c1034",
+        "android_client_info": {
+          "package_name": "com.example.food_donation_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "298389319645-3v6l0ovlah06fv0pkd4uhrhp3hghrhtu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.food_donation_app",
+            "certificate_hash": "a3f87b01450c9923cfa4f8dc00461672eb5d5852"
+          }
+        },
+        {
+          "client_id": "298389319645-02b31cge6d16bi6rkpn8lbfbodgem04s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzRRYpGdDsNn8zeh2IhZZ_BcTwfMtovg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "298389319645-02b31cge6d16bi6rkpn8lbfbodgem04s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
